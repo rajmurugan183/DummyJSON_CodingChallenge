@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": ["id", "firstName", "lastName", "age", "gender", "hair", "address"],
+  "properties": {
+    "id": { "type": "integer" },
+    "firstName": { "type": "string" },
+    "lastName": { "type": "string" },
+    "age": { "type": "integer" },
+    "gender": { "type": "string" },
+    "hair": {
+      "type": "object",
+      "required": ["color", "type"],
+      "properties": {
+        "color": { "type": "string" },
+        "type": { "type": "string" }
+      }
+    },
+    "address": {
+      "type": "object",
+      "required": ["address", "city", "state", "postalCode", "country"],
+      "properties": {
+        "address": { "type": "string" },
+        "city": { "type": "string" },
+        "state": { "type": "string" },
+        "postalCode": { "type": "string" },
+        "country": { "type": "string" }
+      }
+    }
+  }
+}
