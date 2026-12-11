@@ -1,1 +1,2 @@
-*.feature.cs
+*.feature.csbin/
+obj/
