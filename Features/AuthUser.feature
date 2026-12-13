@@ -17,3 +17,5 @@ Feature: Auth
     Given I log in with username "emilys" and password "emilyspass"
     Then the response status code should be 200
     And the response should match the "login" schema
+
+ 
